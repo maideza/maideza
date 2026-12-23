@@ -7,11 +7,11 @@ Completé una formación de 6 semanas en Amazon Connect y construí un contact c
 ## Credenciales
 
 <p>
-<a href="ENLACE_CREDLY_FUNDAMENTALS"><img src="badges/fundamentals.png" width="120" alt="Amazon Connect Fundamentals"></a>
-<a href="ENLACE_CREDLY_AI"><img src="badges/ai-fundamentals.png" width="120" alt="Amazon Connect AI Fundamentals"></a>
-<a href="ENLACE_CREDLY_REPORTING"><img src="badges/reporting-analytics.png" width="120" alt="Amazon Connect Reporting & Analytics"></a>
-<a href="ENLACE_CREDLY_COMMUNICATIONS"><img src="badges/communications-specialist.png" width="120" alt="Amazon Connect Communications Specialist"></a>
-<a href="ENLACE_CREDLY_DEVELOPER"><img src="badges/developer.png" width="120" alt="Amazon Connect Developer"></a>
+<a href="https://www.credly.com/badges/6e1df12b-94d3-493f-8909-e34e60c74c6f/public_url"><img src="badges/fundamentals.png" width="120" alt="Amazon Connect Fundamentals"></a>
+<a href="https://www.credly.com/badges/e511fa3e-9129-408e-88b4-182d19037e17/public_url"><img src="badges/ai-fundamentals.png" width="120" alt="Amazon Connect AI Fundamentals"></a>
+<a href="https://www.credly.com/badges/6e74b1af-1cfc-48b6-9ddd-99e12bef152a/public_url"><img src="badges/reporting-analytics.png" width="120" alt="Amazon Connect Reporting & Analytics"></a>
+<a href="https://www.credly.com/badges/71ddc67d-5bec-4b71-a110-96daa93927fa/public_url"><img src="badges/communications-specialist.png" width="120" alt="Amazon Connect Communications Specialist"></a>
+<a href="https://www.credly.com/badges/cc3e694a-3b42-4ab0-89fa-eca3178a110f/public_url"><img src="badges/developer.png" width="120" alt="Amazon Connect Developer"></a>
 </p>
 
 ## Proyecto destacado
